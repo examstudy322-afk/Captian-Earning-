@@ -1,0 +1,6 @@
+{
+  "name": "Rapido Earning Manager",
+  "description": "Offline-first bike taxi rider earning, cash/online collection, expense tracker, and report manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
